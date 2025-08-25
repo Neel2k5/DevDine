@@ -104,7 +104,7 @@ It provides a general user-facing website as well as a staff access portal with 
 ### 📥 Installation
 ```bash
 # Clone the repository
-git clone https://github.com/Neel2k5/devdine.git
+git clone https://github.com/Neel2k5/DevDine.git
 cd devdine
 ```
 
